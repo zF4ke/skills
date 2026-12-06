@@ -55,6 +55,10 @@ Keep routine success quiet when the result is already clear. Avoid permanent con
 
 For optional app and extension updates, show availability with a quiet indicator on the maintenance destination. Do not add a toast, sound, forced dialog or navigation change. Keep checking separate from downloading and applying, and put review and progress inside the destination the user deliberately opens.
 
+## Extending an existing interface
+
+Build a new control as a sibling of the controls beside it: the same height, padding, radius, border, fill, icon size and pressed state. A side or secondary pill next to a toolbar should read as the same object turned on its side, not a new style. Avoid chunky labeled tiles, glowing gradient fills and sparkle badges when the surrounding controls are quiet. Put a "New" marker inside the control it labels, in the brand tint, rather than floating it over the edge. Check text effects such as shines against both themes at rest and mid-animation; the text must stay readable the whole time.
+
 ## Selection and dragging
 
 Keep substantive content selectable when copying it is useful, including paths, errors, logs, notes and editable fields. Prevent accidental text selection and native image dragging on decorative artwork and app chrome. Verify this with a rendered selection gesture.
