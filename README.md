@@ -23,6 +23,7 @@ The [installation guide](docs/installing.md) covers agent selection, updates, lo
 | --- | --- |
 | [clear-docs](docs/clear-docs.md) | Write and reorganize READMEs, user guides, manuals and reference documentation. |
 | [personal-ui](docs/personal-ui.md) | Design and review interfaces using the owner's preferences and the current product's design system. |
+| [study-page](docs/study-page.md) | Turn a codebase or assignment into a scroll-driven study page for understanding it or preparing an oral exam. |
 
 Each directory contains a `SKILL.md` entry point and any references, scripts or assets that skill needs. Install only the skills relevant to your work.
 
