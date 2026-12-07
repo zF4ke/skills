@@ -7,7 +7,7 @@ description: Build a scroll-driven study page that walks through a codebase or a
 
 Teach a codebase through one continuous **trace**: follow the data from where it is written in the code, through how it is represented and where it is passed, to what the API and the hardware do with it. Every concept is introduced at the point the data reaches it. The page is a single HTML Artifact with a sticky code panel and scroll-driven steps.
 
-Use [personal-ui](../personal-ui/SKILL.md) for the visual design when it is installed. This skill owns the teaching method, the page structure and the build. Without personal-ui, use a restrained dark theme: color tokens on `:root`, one accent color, Inter for text and JetBrains Mono for code, generous spacing, and motion only where it explains something (step highlights, diagrams that animate between states).
+Use [personal-ui](../personal-ui/SKILL.md) for the visual design. This skill owns the teaching method, the page structure and the build. If personal-ui is not installed, get it from https://github.com/zF4ke/skills (`npx skills add zF4ke/skills --skill personal-ui`), the same repo as this skill, and load it before designing the page.
 
 ## Voice
 
