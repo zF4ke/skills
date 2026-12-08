@@ -10,12 +10,14 @@ For installation and updates, use the [shared guide](installing.md). The skill's
 
 ## What the page contains
 
+The walkthrough is always there: a sticky panel with the real source files, where each scroll step highlights a line range and explains it. The other sections are chosen per project, for example:
+
 | Section | Purpose |
 | --- | --- |
-| Walkthrough | A sticky panel with the real source files. Each scroll step highlights a line range and explains it. |
+| The statement, line by line | Each requirement quoted from the assignment, linked to the code and the walkthrough. |
 | Diagrams and traces | Generated SVGs and the actual numbers of one value at every stage. |
 | Likely questions | Exam questions with precise answers. |
 | Live changes | Edits an examiner may ask for, each built and run on a scratch copy, with screenshots. |
 | Self test | Flip cards for quick recall. |
 
-The explanations stay technical: real terms, defined where they first appear, and no analogies. Visual design comes from [Personal UI](personal-ui.md). Build mechanics are in [build.md](../study-page/references/build.md).
+The explanations stay technical: real terms, defined where they first appear, and no analogies. Visual design comes from [Personal UI](personal-ui.md), which the skill requires. Worked examples are in [examples.md](../study-page/references/examples.md). Build mechanics are in [build.md](../study-page/references/build.md).
